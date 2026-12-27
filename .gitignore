@@ -1,0 +1,26 @@
+# 内嵌运行环境与可执行文件（体积大，不纳入版本管理，随安装包/压缩包分发）
+runtime/
+*.exe
+*.dll
+*.pyd
+
+# 本地数据与密钥（严禁提交）
+*.db
+*.sqlite
+*.sqlite3
+.env
+*.key
+secrets*
+
+# Python 缓存与虚拟环境
+__pycache__/
+*.py[cod]
+.ruff_cache/
+.pytest_cache/
+.venv/
+venv/
+
+# 打包产物
+*.zip
+dist/
+build/
